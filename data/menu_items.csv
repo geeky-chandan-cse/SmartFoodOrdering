@@ -1,0 +1,801 @@
+menu_items,cuisine_type
+"garlic bread, tiramisu, pasta, lasagna",Italian
+"hot dog, mac and cheese",American
+"burrito, enchiladas",Mexican
+"tiramisu, pizza, pasta",Italian
+"tacos, quesadilla, guacamole, enchiladas",Mexican
+"lasagna, pasta, pizza, risotto",Italian
+"biryani, naan, paneer tikka",Indian
+"enchiladas, salsa, quesadilla, tacos",Mexican
+"paneer tikka, butter chicken, dal, naan",Indian
+"dal, naan, butter chicken",Indian
+"quesadilla, tacos",Mexican
+"pizza, tiramisu, lasagna",Italian
+"ribs, fries",American
+"sashimi, sushi, ramen",Japanese
+"salsa, enchiladas",Mexican
+"fries, burger, ribs",American
+"burrito, enchiladas",Mexican
+"quesadilla, salsa, tacos",Mexican
+"naan, samosa",Indian
+"guacamole, tacos, burrito",Mexican
+"garlic bread, risotto, tiramisu, pasta",Italian
+"miso soup, sushi, ramen, sashimi",Japanese
+"miso soup, tempura",Japanese
+"paneer tikka, butter chicken",Indian
+"hot dog, ribs, wings, mac and cheese",American
+"lasagna, pasta, pizza",Italian
+"biryani, butter chicken",Indian
+"lasagna, pizza",Italian
+"lasagna, pizza, pasta, tiramisu",Italian
+"hot dog, ribs, wings",American
+"enchiladas, burrito",Mexican
+"fries, wings",American
+"samosa, paneer tikka, biryani",Indian
+"enchiladas, quesadilla",Mexican
+"enchiladas, quesadilla, salsa",Mexican
+"tiramisu, lasagna, pasta",Italian
+"fries, burger, hot dog",American
+"hot dog, ribs",American
+"garlic bread, pasta",Italian
+"guacamole, tacos, salsa, enchiladas",Mexican
+"ramen, sashimi",Japanese
+"ramen, udon",Japanese
+"dal, naan, biryani, samosa",Indian
+"sashimi, sushi, tempura",Japanese
+"butter chicken, dal, biryani",Indian
+"lasagna, pasta",Italian
+"miso soup, udon, sushi, tempura",Japanese
+"burrito, tacos, enchiladas, salsa",Mexican
+"paneer tikka, dal, biryani, naan",Indian
+"ribs, mac and cheese, burger, fries",American
+"pasta, lasagna, tiramisu",Italian
+"hot dog, burger, mac and cheese, ribs",American
+"wings, ribs",American
+"fries, wings, burger",American
+"sushi, miso soup",Japanese
+"butter chicken, naan",Indian
+"naan, butter chicken",Indian
+"hot dog, mac and cheese, fries, burger",American
+"paneer tikka, butter chicken, naan, samosa",Indian
+"tiramisu, risotto, garlic bread",Italian
+"biryani, butter chicken, naan",Indian
+"udon, miso soup, sashimi, ramen",Japanese
+"dal, biryani, butter chicken, naan",Indian
+"sushi, ramen, tempura",Japanese
+"salsa, tacos, guacamole",Mexican
+"guacamole, burrito, salsa",Mexican
+"lasagna, garlic bread",Italian
+"biryani, dal",Indian
+"burger, hot dog, wings",American
+"burger, wings, fries",American
+"naan, samosa, biryani",Indian
+"garlic bread, pizza, risotto",Italian
+"miso soup, sushi, udon, ramen",Japanese
+"mac and cheese, burger, wings",American
+"butter chicken, biryani",Indian
+"miso soup, sushi, tempura, udon",Japanese
+"butter chicken, paneer tikka, naan",Indian
+"burrito, salsa, tacos",Mexican
+"burrito, guacamole",Mexican
+"naan, samosa, dal, biryani",Indian
+"tacos, guacamole, salsa",Mexican
+"enchiladas, salsa, quesadilla",Mexican
+"tacos, guacamole",Mexican
+"enchiladas, guacamole",Mexican
+"quesadilla, guacamole, tacos",Mexican
+"salsa, tacos, enchiladas",Mexican
+"naan, biryani",Indian
+"tacos, salsa, quesadilla",Mexican
+"enchiladas, quesadilla, guacamole, tacos",Mexican
+"naan, samosa, butter chicken, dal",Indian
+"tiramisu, pasta",Italian
+"udon, sashimi",Japanese
+"fries, burger",American
+"wings, mac and cheese, burger, fries",American
+"fries, mac and cheese",American
+"ramen, sushi, sashimi, udon",Japanese
+"tacos, salsa, enchiladas",Mexican
+"quesadilla, burrito",Mexican
+"wings, ribs",American
+"quesadilla, tacos",Mexican
+"ramen, sashimi",Japanese
+"biryani, paneer tikka",Indian
+"ribs, mac and cheese",American
+"burger, hot dog, fries, mac and cheese",American
+"guacamole, quesadilla, burrito",Mexican
+"lasagna, garlic bread",Italian
+"wings, burger, mac and cheese, fries",American
+"dal, samosa, naan",Indian
+"udon, miso soup, sushi, ramen",Japanese
+"sushi, ramen, tempura, udon",Japanese
+"enchiladas, tacos, burrito, salsa",Mexican
+"naan, butter chicken, biryani",Indian
+"biryani, naan, samosa, dal",Indian
+"burger, ribs, wings",American
+"wings, fries",American
+"fries, wings, burger, mac and cheese",American
+"burrito, guacamole",Mexican
+"salsa, enchiladas",Mexican
+"mac and cheese, wings",American
+"hot dog, fries, wings, burger",American
+"burger, wings, fries, ribs",American
+"pizza, garlic bread, risotto, tiramisu",Italian
+"risotto, tiramisu",Italian
+"ribs, burger, mac and cheese, wings",American
+"tiramisu, risotto, pasta",Italian
+"burrito, tacos, quesadilla, salsa",Mexican
+"tiramisu, lasagna, garlic bread, pizza",Italian
+"biryani, naan, samosa, paneer tikka",Indian
+"guacamole, burrito, enchiladas",Mexican
+"quesadilla, burrito, tacos, enchiladas",Mexican
+"tacos, quesadilla",Mexican
+"dal, samosa, biryani",Indian
+"burrito, tacos",Mexican
+"tempura, udon, sashimi",Japanese
+"dal, samosa, paneer tikka, butter chicken",Indian
+"udon, tempura",Japanese
+"tempura, sashimi, sushi",Japanese
+"mac and cheese, burger, wings",American
+"tiramisu, pasta, lasagna",Italian
+"burger, hot dog",American
+"tacos, guacamole, burrito",Mexican
+"guacamole, salsa, enchiladas, tacos",Mexican
+"mac and cheese, fries, ribs, burger",American
+"garlic bread, pizza, pasta",Italian
+"tiramisu, lasagna, pasta",Italian
+"ribs, hot dog",American
+"tempura, ramen",Japanese
+"tiramisu, lasagna, garlic bread",Italian
+"quesadilla, enchiladas, salsa",Mexican
+"garlic bread, tiramisu",Italian
+"hot dog, mac and cheese",American
+"salsa, burrito, enchiladas",Mexican
+"tacos, guacamole, quesadilla",Mexican
+"naan, dal, samosa, paneer tikka",Indian
+"mac and cheese, fries",American
+"butter chicken, biryani, naan",Indian
+"sashimi, miso soup, tempura",Japanese
+"samosa, biryani, dal, paneer tikka",Indian
+"lasagna, risotto",Italian
+"tiramisu, lasagna",Italian
+"enchiladas, burrito, tacos",Mexican
+"tacos, enchiladas, burrito, salsa",Mexican
+"pizza, pasta, garlic bread, risotto",Italian
+"quesadilla, enchiladas, tacos, burrito",Mexican
+"dal, biryani, naan, butter chicken",Indian
+"sushi, tempura, ramen, sashimi",Japanese
+"salsa, tacos, enchiladas, burrito",Mexican
+"tacos, guacamole, quesadilla, burrito",Mexican
+"dal, paneer tikka, biryani, samosa",Indian
+"burrito, tacos",Mexican
+"pizza, tiramisu, lasagna",Italian
+"burrito, quesadilla, guacamole",Mexican
+"garlic bread, pasta, pizza",Italian
+"pasta, pizza, risotto",Italian
+"burger, mac and cheese, wings",American
+"tacos, quesadilla, enchiladas",Mexican
+"tempura, sashimi",Japanese
+"tiramisu, garlic bread, lasagna, risotto",Italian
+"sashimi, sushi, udon, ramen",Japanese
+"wings, mac and cheese, hot dog, burger",American
+"pasta, tiramisu, garlic bread, lasagna",Italian
+"samosa, biryani",Indian
+"fries, mac and cheese, wings",American
+"salsa, quesadilla, enchiladas",Mexican
+"wings, ribs, burger, fries",American
+"biryani, samosa, dal, naan",Indian
+"lasagna, pizza",Italian
+"wings, hot dog",American
+"fries, burger, ribs",American
+"fries, ribs",American
+"risotto, pasta",Italian
+"pizza, lasagna",Italian
+"risotto, pasta",Italian
+"hot dog, burger",American
+"sushi, tempura",Japanese
+"butter chicken, naan",Indian
+"lasagna, garlic bread, risotto",Italian
+"dal, naan, butter chicken",Indian
+"mac and cheese, wings, hot dog, fries",American
+"pasta, lasagna, pizza",Italian
+"udon, ramen, sushi, miso soup",Japanese
+"miso soup, sushi",Japanese
+"naan, biryani",Indian
+"wings, mac and cheese, hot dog",American
+"samosa, biryani, butter chicken",Indian
+"tacos, guacamole",Mexican
+"ribs, burger, wings",American
+"miso soup, ramen, sashimi",Japanese
+"sushi, udon, ramen",Japanese
+"pasta, garlic bread, risotto, tiramisu",Italian
+"butter chicken, naan",Indian
+"biryani, paneer tikka, butter chicken, naan",Indian
+"butter chicken, paneer tikka",Indian
+"udon, miso soup",Japanese
+"salsa, tacos, burrito",Mexican
+"tacos, quesadilla",Mexican
+"dal, biryani, paneer tikka",Indian
+"salsa, guacamole, burrito",Mexican
+"guacamole, tacos",Mexican
+"lasagna, pasta, tiramisu, garlic bread",Italian
+"paneer tikka, biryani, naan",Indian
+"butter chicken, naan",Indian
+"paneer tikka, dal, samosa",Indian
+"burrito, enchiladas, guacamole, quesadilla",Mexican
+"udon, ramen",Japanese
+"burger, ribs",American
+"naan, dal, samosa, biryani",Indian
+"sashimi, udon, ramen",Japanese
+"pizza, tiramisu, risotto, garlic bread",Italian
+"tacos, enchiladas, guacamole",Mexican
+"biryani, dal, paneer tikka, naan",Indian
+"paneer tikka, samosa",Indian
+"burrito, guacamole, salsa",Mexican
+"lasagna, pizza, garlic bread, tiramisu",Italian
+"salsa, quesadilla, guacamole",Mexican
+"paneer tikka, dal, samosa",Indian
+"dal, biryani, samosa",Indian
+"wings, burger, mac and cheese",American
+"miso soup, tempura, udon",Japanese
+"butter chicken, samosa, dal",Indian
+"dal, butter chicken, paneer tikka",Indian
+"lasagna, garlic bread",Italian
+"lasagna, tiramisu, risotto",Italian
+"quesadilla, burrito, salsa, enchiladas",Mexican
+"tiramisu, lasagna, pizza, risotto",Italian
+"hot dog, burger, wings, ribs",American
+"sashimi, miso soup, sushi",Japanese
+"sushi, sashimi, tempura",Japanese
+"sashimi, udon, ramen, tempura",Japanese
+"burrito, salsa, guacamole, enchiladas",Mexican
+"burrito, guacamole, salsa",Mexican
+"butter chicken, naan, dal",Indian
+"enchiladas, guacamole",Mexican
+"sashimi, sushi, miso soup, tempura",Japanese
+"sushi, sashimi, udon",Japanese
+"udon, sashimi",Japanese
+"burger, ribs",American
+"pizza, risotto, tiramisu, garlic bread",Italian
+"pasta, pizza, risotto, garlic bread",Italian
+"risotto, pizza, tiramisu, pasta",Italian
+"tiramisu, garlic bread",Italian
+"lasagna, garlic bread, tiramisu",Italian
+"ramen, tempura, miso soup, sashimi",Japanese
+"naan, biryani",Indian
+"butter chicken, paneer tikka, biryani, dal",Indian
+"burger, fries",American
+"dal, biryani, paneer tikka, naan",Indian
+"garlic bread, pasta, pizza",Italian
+"wings, ribs, mac and cheese, hot dog",American
+"quesadilla, tacos, burrito, enchiladas",Mexican
+"burrito, salsa",Mexican
+"guacamole, tacos, quesadilla, salsa",Mexican
+"naan, dal",Indian
+"mac and cheese, burger",American
+"samosa, naan, biryani, paneer tikka",Indian
+"sushi, sashimi, tempura, miso soup",Japanese
+"butter chicken, samosa",Indian
+"paneer tikka, naan, biryani, butter chicken",Indian
+"sushi, ramen",Japanese
+"tacos, enchiladas",Mexican
+"lasagna, pasta, risotto, tiramisu",Italian
+"guacamole, quesadilla, enchiladas",Mexican
+"mac and cheese, wings, burger, hot dog",American
+"quesadilla, tacos, salsa",Mexican
+"samosa, butter chicken, dal",Indian
+"salsa, burrito",Mexican
+"naan, dal, samosa",Indian
+"quesadilla, guacamole, enchiladas",Mexican
+"tiramisu, pasta",Italian
+"sushi, ramen, miso soup, sashimi",Japanese
+"biryani, dal, samosa",Indian
+"garlic bread, risotto",Italian
+"ribs, wings, burger",American
+"udon, miso soup, tempura",Japanese
+"naan, samosa",Indian
+"tacos, quesadilla, guacamole",Mexican
+"naan, paneer tikka",Indian
+"burger, hot dog",American
+"sushi, tempura, sashimi",Japanese
+"hot dog, wings, burger",American
+"dal, biryani, naan, paneer tikka",Indian
+"lasagna, pizza, garlic bread, pasta",Italian
+"risotto, lasagna, garlic bread",Italian
+"udon, miso soup",Japanese
+"sashimi, tempura",Japanese
+"tacos, quesadilla",Mexican
+"mac and cheese, hot dog",American
+"naan, biryani, butter chicken",Indian
+"miso soup, udon, tempura",Japanese
+"risotto, lasagna",Italian
+"miso soup, tempura, udon",Japanese
+"burger, ribs, wings",American
+"mac and cheese, hot dog",American
+"garlic bread, tiramisu, risotto, pasta",Italian
+"ribs, hot dog",American
+"risotto, tiramisu, lasagna",Italian
+"paneer tikka, butter chicken, biryani, samosa",Indian
+"butter chicken, biryani, dal",Indian
+"pizza, tiramisu, risotto, garlic bread",Italian
+"ramen, tempura",Japanese
+"butter chicken, dal, biryani, samosa",Indian
+"sushi, ramen, sashimi",Japanese
+"garlic bread, tiramisu, pasta",Italian
+"ribs, mac and cheese, fries, burger",American
+"udon, tempura, ramen",Japanese
+"miso soup, sashimi",Japanese
+"fries, hot dog, burger, mac and cheese",American
+"pizza, pasta",Italian
+"burger, wings",American
+"ramen, tempura, udon",Japanese
+"lasagna, pizza",Italian
+"naan, paneer tikka, butter chicken",Indian
+"fries, burger, hot dog",American
+"burrito, guacamole, enchiladas",Mexican
+"burger, hot dog, wings, ribs",American
+"sashimi, tempura, miso soup",Japanese
+"wings, mac and cheese, ribs",American
+"garlic bread, pasta, lasagna",Italian
+"quesadilla, salsa",Mexican
+"burrito, quesadilla, tacos",Mexican
+"miso soup, udon",Japanese
+"ramen, miso soup, udon, sashimi",Japanese
+"mac and cheese, fries, burger, wings",American
+"pasta, lasagna",Italian
+"butter chicken, samosa",Indian
+"naan, dal",Indian
+"samosa, paneer tikka, dal",Indian
+"butter chicken, biryani, dal",Indian
+"tiramisu, garlic bread",Italian
+"salsa, quesadilla, tacos",Mexican
+"enchiladas, salsa, burrito",Mexican
+"burrito, salsa, tacos",Mexican
+"sushi, udon",Japanese
+"wings, burger",American
+"samosa, biryani, butter chicken",Indian
+"samosa, dal",Indian
+"butter chicken, dal, paneer tikka",Indian
+"ramen, udon",Japanese
+"guacamole, tacos",Mexican
+"miso soup, udon",Japanese
+"dal, samosa",Indian
+"quesadilla, enchiladas, tacos, guacamole",Mexican
+"paneer tikka, samosa, butter chicken, dal",Indian
+"mac and cheese, ribs",American
+"pizza, pasta, lasagna, risotto",Italian
+"tiramisu, garlic bread",Italian
+"burrito, quesadilla, salsa",Mexican
+"biryani, naan, butter chicken, samosa",Indian
+"dal, samosa, biryani, naan",Indian
+"pasta, pizza",Italian
+"guacamole, tacos",Mexican
+"tempura, sushi",Japanese
+"enchiladas, guacamole, tacos",Mexican
+"ribs, fries",American
+"paneer tikka, butter chicken",Indian
+"burrito, salsa, tacos",Mexican
+"pasta, risotto, garlic bread, tiramisu",Italian
+"sashimi, ramen",Japanese
+"naan, dal, butter chicken",Indian
+"garlic bread, pasta, lasagna, pizza",Italian
+"tiramisu, garlic bread, lasagna, risotto",Italian
+"fries, mac and cheese, ribs",American
+"butter chicken, biryani, paneer tikka, dal",Indian
+"tempura, sushi",Japanese
+"ribs, fries, mac and cheese, hot dog",American
+"quesadilla, enchiladas",Mexican
+"quesadilla, tacos, enchiladas, salsa",Mexican
+"enchiladas, salsa, burrito",Mexican
+"biryani, samosa, naan, dal",Indian
+"sashimi, udon, sushi",Japanese
+"tiramisu, pizza",Italian
+"biryani, butter chicken",Indian
+"lasagna, tiramisu, pizza",Italian
+"tacos, enchiladas, salsa",Mexican
+"risotto, pizza, lasagna",Italian
+"naan, paneer tikka, samosa",Indian
+"burger, wings, hot dog",American
+"mac and cheese, ribs",American
+"tiramisu, garlic bread, risotto, pasta",Italian
+"fries, burger, wings",American
+"risotto, pasta, garlic bread, lasagna",Italian
+"sashimi, ramen, miso soup, tempura",Japanese
+"lasagna, pizza",Italian
+"tacos, quesadilla",Mexican
+"pizza, lasagna",Italian
+"paneer tikka, samosa, biryani",Indian
+"pasta, pizza, tiramisu, lasagna",Italian
+"tempura, ramen",Japanese
+"mac and cheese, ribs, fries",American
+"biryani, paneer tikka",Indian
+"dal, biryani, samosa",Indian
+"pizza, garlic bread, pasta, risotto",Italian
+"ribs, wings, fries",American
+"paneer tikka, dal, biryani",Indian
+"garlic bread, pasta, risotto, tiramisu",Italian
+"quesadilla, enchiladas, salsa, burrito",Mexican
+"tiramisu, pizza",Italian
+"tacos, enchiladas",Mexican
+"garlic bread, pizza",Italian
+"salsa, guacamole, tacos",Mexican
+"biryani, paneer tikka, dal, samosa",Indian
+"ribs, burger, fries",American
+"butter chicken, naan, paneer tikka, biryani",Indian
+"pasta, tiramisu",Italian
+"miso soup, udon, ramen, sashimi",Japanese
+"udon, miso soup, ramen, tempura",Japanese
+"dal, naan, samosa",Indian
+"quesadilla, salsa, guacamole",Mexican
+"hot dog, fries, ribs, burger",American
+"salsa, tacos, guacamole, enchiladas",Mexican
+"hot dog, ribs, mac and cheese, fries",American
+"risotto, tiramisu, pasta",Italian
+"garlic bread, pizza, tiramisu, risotto",Italian
+"paneer tikka, samosa",Indian
+"pizza, tiramisu, pasta, lasagna",Italian
+"naan, dal",Indian
+"dal, naan, butter chicken",Indian
+"udon, tempura, sashimi, sushi",Japanese
+"tiramisu, garlic bread",Italian
+"quesadilla, tacos",Mexican
+"burrito, quesadilla",Mexican
+"burrito, tacos",Mexican
+"enchiladas, guacamole, tacos, salsa",Mexican
+"udon, sashimi, tempura, ramen",Japanese
+"naan, samosa, butter chicken",Indian
+"sashimi, tempura, ramen, sushi",Japanese
+"ribs, mac and cheese, burger",American
+"pasta, tiramisu, lasagna, pizza",Italian
+"guacamole, enchiladas, salsa",Mexican
+"pizza, risotto, tiramisu, lasagna",Italian
+"tiramisu, garlic bread",Italian
+"risotto, tiramisu, pizza, garlic bread",Italian
+"sushi, udon",Japanese
+"naan, dal, butter chicken",Indian
+"biryani, naan",Indian
+"butter chicken, samosa, naan",Indian
+"butter chicken, paneer tikka, dal",Indian
+"salsa, guacamole, tacos",Mexican
+"guacamole, burrito",Mexican
+"mac and cheese, fries, hot dog, burger",American
+"samosa, naan, butter chicken",Indian
+"miso soup, tempura",Japanese
+"enchiladas, guacamole, burrito",Mexican
+"wings, fries",American
+"butter chicken, samosa, paneer tikka",Indian
+"hot dog, mac and cheese, burger",American
+"burger, fries",American
+"burrito, enchiladas, tacos",Mexican
+"tempura, miso soup",Japanese
+"ramen, tempura",Japanese
+"fries, wings, hot dog",American
+"tacos, guacamole, enchiladas",Mexican
+"lasagna, tiramisu, garlic bread, risotto",Italian
+"paneer tikka, biryani, butter chicken",Indian
+"hot dog, ribs",American
+"butter chicken, paneer tikka",Indian
+"burrito, enchiladas, guacamole, tacos",Mexican
+"biryani, paneer tikka",Indian
+"quesadilla, tacos",Mexican
+"biryani, naan",Indian
+"samosa, butter chicken, dal, naan",Indian
+"tempura, sashimi, udon",Japanese
+"risotto, garlic bread, tiramisu",Italian
+"tiramisu, pizza, lasagna",Italian
+"tacos, burrito, quesadilla",Mexican
+"ribs, wings, hot dog, burger",American
+"paneer tikka, dal, biryani, naan",Indian
+"naan, biryani",Indian
+"enchiladas, quesadilla, guacamole, burrito",Mexican
+"risotto, pasta, pizza, garlic bread",Italian
+"butter chicken, dal, biryani",Indian
+"tiramisu, pizza",Italian
+"guacamole, salsa",Mexican
+"biryani, samosa, dal, butter chicken",Indian
+"hot dog, wings",American
+"sashimi, miso soup, tempura, ramen",Japanese
+"dal, samosa",Indian
+"pizza, garlic bread",Italian
+"mac and cheese, burger, hot dog, wings",American
+"naan, biryani, samosa, butter chicken",Indian
+"guacamole, quesadilla, burrito",Mexican
+"hot dog, ribs, burger, mac and cheese",American
+"ribs, burger, wings, fries",American
+"fries, wings, ribs, hot dog",American
+"garlic bread, lasagna, tiramisu, risotto",Italian
+"ribs, fries, hot dog",American
+"lasagna, pasta",Italian
+"enchiladas, quesadilla, burrito",Mexican
+"tiramisu, pasta, lasagna, garlic bread",Italian
+"mac and cheese, hot dog, fries, burger",American
+"enchiladas, burrito, salsa, tacos",Mexican
+"tacos, guacamole, salsa, burrito",Mexican
+"samosa, naan",Indian
+"risotto, garlic bread, pasta, pizza",Italian
+"garlic bread, pizza, risotto, lasagna",Italian
+"burger, mac and cheese",American
+"quesadilla, enchiladas, guacamole",Mexican
+"udon, tempura, sashimi",Japanese
+"udon, miso soup",Japanese
+"salsa, enchiladas, burrito",Mexican
+"mac and cheese, wings",American
+"dal, biryani, paneer tikka, naan",Indian
+"pizza, tiramisu, lasagna",Italian
+"butter chicken, samosa, dal, naan",Indian
+"udon, tempura",Japanese
+"garlic bread, pizza, risotto",Italian
+"naan, butter chicken",Indian
+"tempura, sushi, udon, sashimi",Japanese
+"fries, burger, wings, hot dog",American
+"ribs, hot dog",American
+"burger, hot dog, mac and cheese, wings",American
+"paneer tikka, biryani, butter chicken, naan",Indian
+"burger, ribs, fries, wings",American
+"udon, miso soup, tempura, sashimi",Japanese
+"dal, biryani, butter chicken",Indian
+"tiramisu, pasta, lasagna",Italian
+"hot dog, mac and cheese",American
+"udon, sushi",Japanese
+"quesadilla, enchiladas",Mexican
+"pasta, tiramisu",Italian
+"lasagna, pasta, garlic bread, pizza",Italian
+"burger, wings",American
+"pizza, risotto, lasagna, tiramisu",Italian
+"sushi, udon, miso soup",Japanese
+"paneer tikka, naan",Indian
+"hot dog, fries, mac and cheese",American
+"sashimi, tempura, miso soup",Japanese
+"dal, naan, butter chicken, paneer tikka",Indian
+"tacos, salsa, enchiladas, guacamole",Mexican
+"pasta, risotto",Italian
+"guacamole, quesadilla, burrito, enchiladas",Mexican
+"garlic bread, tiramisu",Italian
+"fries, ribs, hot dog",American
+"garlic bread, pasta, tiramisu",Italian
+"udon, sushi",Japanese
+"lasagna, garlic bread, pizza, tiramisu",Italian
+"salsa, enchiladas, tacos, burrito",Mexican
+"quesadilla, enchiladas",Mexican
+"quesadilla, salsa, burrito, tacos",Mexican
+"guacamole, burrito, tacos, salsa",Mexican
+"guacamole, quesadilla, tacos",Mexican
+"enchiladas, tacos, salsa",Mexican
+"tempura, ramen, sushi, udon",Japanese
+"naan, biryani, dal, samosa",Indian
+"quesadilla, tacos, guacamole",Mexican
+"quesadilla, salsa, tacos, enchiladas",Mexican
+"sashimi, tempura, sushi, udon",Japanese
+"butter chicken, paneer tikka",Indian
+"dal, naan, biryani, samosa",Indian
+"enchiladas, salsa, guacamole",Mexican
+"pasta, lasagna",Italian
+"enchiladas, quesadilla, salsa",Mexican
+"hot dog, fries, ribs, mac and cheese",American
+"quesadilla, enchiladas",Mexican
+"biryani, butter chicken, paneer tikka",Indian
+"guacamole, tacos, enchiladas, quesadilla",Mexican
+"tacos, enchiladas, salsa, quesadilla",Mexican
+"samosa, biryani, naan, paneer tikka",Indian
+"guacamole, quesadilla, salsa",Mexican
+"udon, sashimi, sushi, ramen",Japanese
+"miso soup, sashimi",Japanese
+"lasagna, pasta, risotto, pizza",Italian
+"burger, hot dog, mac and cheese",American
+"pasta, lasagna",Italian
+"sashimi, ramen",Japanese
+"butter chicken, samosa, biryani, dal",Indian
+"butter chicken, samosa",Indian
+"sashimi, tempura, udon, sushi",Japanese
+"butter chicken, paneer tikka, biryani, dal",Indian
+"garlic bread, pizza, tiramisu",Italian
+"tiramisu, garlic bread, lasagna, pasta",Italian
+"fries, wings",American
+"butter chicken, biryani, samosa",Indian
+"dal, butter chicken, naan, paneer tikka",Indian
+"guacamole, salsa, tacos, quesadilla",Mexican
+"guacamole, quesadilla, salsa, tacos",Mexican
+"sushi, tempura, ramen, udon",Japanese
+"salsa, enchiladas, burrito",Mexican
+"pizza, lasagna",Italian
+"samosa, butter chicken, dal, biryani",Indian
+"udon, sashimi",Japanese
+"dal, samosa",Indian
+"tacos, quesadilla, salsa",Mexican
+"miso soup, udon, ramen",Japanese
+"mac and cheese, wings",American
+"fries, ribs",American
+"quesadilla, burrito, tacos, salsa",Mexican
+"udon, ramen",Japanese
+"tiramisu, risotto, pizza, pasta",Italian
+"lasagna, pasta, tiramisu, pizza",Italian
+"tacos, enchiladas, burrito, guacamole",Mexican
+"mac and cheese, ribs, fries",American
+"samosa, butter chicken, dal, biryani",Indian
+"garlic bread, tiramisu, risotto, lasagna",Italian
+"ramen, sushi",Japanese
+"fries, mac and cheese, hot dog, ribs",American
+"hot dog, ribs",American
+"samosa, butter chicken, naan",Indian
+"lasagna, pasta, pizza",Italian
+"wings, hot dog",American
+"samosa, dal, naan",Indian
+"miso soup, sashimi, ramen",Japanese
+"sashimi, sushi, tempura",Japanese
+"tacos, enchiladas, salsa, quesadilla",Mexican
+"samosa, dal",Indian
+"butter chicken, dal, naan, biryani",Indian
+"wings, fries, burger",American
+"risotto, lasagna, pizza, tiramisu",Italian
+"sashimi, ramen",Japanese
+"pasta, tiramisu",Italian
+"samosa, butter chicken",Indian
+"ribs, wings",American
+"tacos, salsa",Mexican
+"enchiladas, tacos, burrito",Mexican
+"burger, ribs, hot dog",American
+"naan, samosa",Indian
+"butter chicken, dal, samosa",Indian
+"udon, sashimi",Japanese
+"butter chicken, biryani",Indian
+"quesadilla, enchiladas, tacos",Mexican
+"guacamole, burrito",Mexican
+"ribs, hot dog, burger, mac and cheese",American
+"biryani, samosa",Indian
+"pizza, risotto",Italian
+"samosa, butter chicken",Indian
+"naan, dal, samosa, biryani",Indian
+"sushi, tempura, ramen, sashimi",Japanese
+"udon, sushi, ramen",Japanese
+"tacos, enchiladas, salsa, quesadilla",Mexican
+"sashimi, miso soup, tempura",Japanese
+"tempura, sashimi, sushi",Japanese
+"biryani, butter chicken",Indian
+"tiramisu, pasta, garlic bread, lasagna",Italian
+"samosa, butter chicken",Indian
+"burger, wings",American
+"pizza, tiramisu",Italian
+"garlic bread, pizza",Italian
+"pasta, risotto, garlic bread",Italian
+"naan, butter chicken, paneer tikka, dal",Indian
+"garlic bread, risotto, pizza",Italian
+"hot dog, mac and cheese, burger",American
+"burrito, guacamole, quesadilla, enchiladas",Mexican
+"lasagna, pasta",Italian
+"sushi, sashimi, udon, miso soup",Japanese
+"pasta, tiramisu, lasagna",Italian
+"burrito, guacamole, salsa, tacos",Mexican
+"wings, fries, hot dog",American
+"ramen, tempura, udon, sushi",Japanese
+"tiramisu, pasta, garlic bread, risotto",Italian
+"biryani, butter chicken, samosa",Indian
+"naan, samosa, butter chicken, dal",Indian
+"samosa, naan, biryani",Indian
+"sushi, udon",Japanese
+"miso soup, sashimi, sushi",Japanese
+"mac and cheese, hot dog, wings, fries",American
+"sushi, udon, ramen, miso soup",Japanese
+"dal, butter chicken, naan",Indian
+"tempura, ramen, sushi, udon",Japanese
+"quesadilla, guacamole, salsa",Mexican
+"samosa, paneer tikka, butter chicken",Indian
+"sushi, ramen, miso soup",Japanese
+"butter chicken, naan, paneer tikka",Indian
+"tiramisu, pasta, pizza",Italian
+"burrito, enchiladas, guacamole, tacos",Mexican
+"burger, wings, ribs",American
+"mac and cheese, wings",American
+"garlic bread, tiramisu",Italian
+"naan, biryani, paneer tikka, samosa",Indian
+"dal, paneer tikka, naan",Indian
+"risotto, lasagna, tiramisu, pasta",Italian
+"udon, sashimi, tempura",Japanese
+"quesadilla, enchiladas, salsa",Mexican
+"sushi, udon, sashimi, miso soup",Japanese
+"miso soup, sashimi, tempura",Japanese
+"hot dog, ribs, burger",American
+"enchiladas, tacos",Mexican
+"miso soup, ramen, tempura",Japanese
+"ribs, mac and cheese, fries",American
+"tacos, burrito",Mexican
+"butter chicken, samosa",Indian
+"pizza, garlic bread, tiramisu",Italian
+"quesadilla, guacamole, salsa, tacos",Mexican
+"paneer tikka, dal",Indian
+"sushi, udon, sashimi, miso soup",Japanese
+"hot dog, burger, ribs, fries",American
+"mac and cheese, hot dog",American
+"enchiladas, guacamole",Mexican
+"pizza, garlic bread, pasta",Italian
+"lasagna, garlic bread, pizza, risotto",Italian
+"biryani, butter chicken, dal",Indian
+"lasagna, pasta",Italian
+"burger, fries, hot dog",American
+"wings, hot dog",American
+"ramen, tempura, sashimi, udon",Japanese
+"miso soup, ramen, tempura, udon",Japanese
+"tiramisu, pizza, pasta",Italian
+"dal, samosa, naan, paneer tikka",Indian
+"tiramisu, pasta, lasagna, pizza",Italian
+"sashimi, ramen, tempura, miso soup",Japanese
+"tiramisu, garlic bread, pizza, pasta",Italian
+"butter chicken, paneer tikka, dal, biryani",Indian
+"burger, wings, fries",American
+"quesadilla, burrito, salsa, guacamole",Mexican
+"wings, ribs, hot dog, fries",American
+"mac and cheese, fries, wings, ribs",American
+"lasagna, tiramisu, risotto, pasta",Italian
+"risotto, pizza",Italian
+"guacamole, enchiladas, tacos, burrito",Mexican
+"lasagna, tiramisu, garlic bread",Italian
+"butter chicken, samosa, dal, biryani",Indian
+"garlic bread, tiramisu, lasagna",Italian
+"butter chicken, paneer tikka, biryani, dal",Indian
+"guacamole, burrito, tacos",Mexican
+"quesadilla, guacamole, enchiladas",Mexican
+"paneer tikka, butter chicken, naan, dal",Indian
+"lasagna, pizza, risotto",Italian
+"ramen, udon",Japanese
+"hot dog, ribs",American
+"wings, ribs, mac and cheese, hot dog",American
+"pizza, risotto, pasta, lasagna",Italian
+"ramen, udon, miso soup, sushi",Japanese
+"butter chicken, paneer tikka",Indian
+"salsa, burrito, quesadilla",Mexican
+"tacos, salsa, quesadilla, guacamole",Mexican
+"lasagna, tiramisu, pasta",Italian
+"fries, burger, wings",American
+"quesadilla, enchiladas, tacos, guacamole",Mexican
+"ribs, wings, fries, burger",American
+"sushi, udon",Japanese
+"hot dog, wings, mac and cheese",American
+"tiramisu, pasta",Italian
+"butter chicken, paneer tikka",Indian
+"miso soup, ramen",Japanese
+"burger, mac and cheese, hot dog, wings",American
+"paneer tikka, butter chicken, dal, biryani",Indian
+"butter chicken, naan",Indian
+"butter chicken, dal, samosa",Indian
+"lasagna, tiramisu",Italian
+"risotto, tiramisu",Italian
+"sushi, udon, miso soup, ramen",Japanese
+"dal, biryani, naan, butter chicken",Indian
+"wings, hot dog",American
+"lasagna, tiramisu, pasta, risotto",Italian
+"garlic bread, tiramisu, risotto",Italian
+"guacamole, enchiladas, burrito",Mexican
+"udon, miso soup, sashimi, tempura",Japanese
+"ramen, sushi, miso soup",Japanese
+"wings, fries, ribs",American
+"hot dog, ribs, burger, mac and cheese",American
+"hot dog, burger, fries, wings",American
+"quesadilla, salsa, tacos",Mexican
+"biryani, butter chicken, dal",Indian
+"paneer tikka, butter chicken, dal",Indian
+"burger, mac and cheese, ribs",American
+"guacamole, tacos",Mexican
+"udon, ramen, miso soup",Japanese
+"garlic bread, pizza",Italian
+"enchiladas, quesadilla, tacos, guacamole",Mexican
+"quesadilla, burrito, tacos",Mexican
+"enchiladas, quesadilla, salsa",Mexican
+"udon, miso soup, ramen, tempura",Japanese
+"tiramisu, pasta",Italian
+"guacamole, burrito, salsa",Mexican
+"butter chicken, samosa",Indian
+"tiramisu, garlic bread, risotto",Italian
+"hot dog, fries",American
+"ribs, wings, mac and cheese",American
+"lasagna, garlic bread, risotto",Italian
+"ramen, miso soup",Japanese
+"salsa, tacos, quesadilla",Mexican
+"fries, wings, mac and cheese",American
+"naan, dal, butter chicken",Indian
+"samosa, biryani, dal, naan",Indian
+"paneer tikka, dal",Indian
+"burger, hot dog, wings",American
+"butter chicken, paneer tikka",Indian
+"risotto, garlic bread, pasta, lasagna",Italian
+"sushi, ramen",Japanese
+"samosa, naan",Indian
+"quesadilla, tacos",Mexican
