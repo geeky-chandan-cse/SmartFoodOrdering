@@ -41,7 +41,7 @@ class DeliveryTimeModel:
    
         if self.is_ai and self.model:
             # Encode string parameters to integers corresponding to the LabelEncoder
-                    # Use ORIGINAL string values, not encoded integers
+            # Use ORIGINAL string values, not encoded integers
             X = pd.DataFrame({
                 "distance_km": [distance_km],
                 "weather": [weather],  # Keep as "Clear", "Rainy", etc.
@@ -132,29 +132,6 @@ class RecommendationModel:
             }
     
     def _ai_recommend(self, past_orders: List[str]) -> Dict[str, Any]:
-        # ============================================================
-        # TO DO: IMPLEMENT AI RECOMMENDATION (Students)
-        # ============================================================
-        # You have access to:
-        #   - self.item_embeddings: dict of item similarities from .pkl
-        #     Format: {"pizza": {"pasta": 0.8, "burger": 0.6}, ...}
-        #   - past_orders: list of previously ordered items
-        #
-        # Steps:
-        #   1. Look at the user's past orders
-        #   2. Find similar items using self.item_embeddings
-        #   3. Recommend the most similar item NOT already ordered
-        #
-        # Expected return format:
-        #   {
-        #       "item": "<recommended_item_name>",
-        #       "confidence": <float between 0-1>,
-        #       "model": "ai",
-        #       "reasoning": "<why this was recommended>"
-        #   }
-        #
-        # Fallback: if no recommendations found, return the most ordered item
-        # ============================================================
         # Find the most similar item to past orders
         best_recommendation = None
         highest_similarity = -1
